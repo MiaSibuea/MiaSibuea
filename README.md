@@ -1,4 +1,3 @@
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=FFB6D5,F8C8DC,EBD5FF&height=200&section=header&text=Hello,%20I'm%20Mia!&fontSize=42&fontColor=9D174D&animation=fadeIn&fontAlignY=38&desc=Welcome%20to%20my%20little%20coding%20world%20%E2%99%A1&descAlignY=60&descSize=16" width="100%"/>
@@ -85,6 +84,16 @@ I'm a student exploring the world of programming and technology.
 ## 🌷 My Coding Journey
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=MiaSibuea&bg_color=fff0f5&color=9d174d&line=e75480&point=f48fb1&area=true&hide_border=true" width="100%"/>
+
+<br/>
+
+### 🍓 Strawberry Contribution Snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MiaSibuea/MiaSibuea/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MiaSibuea/MiaSibuea/output/github-contribution-grid-snake.svg" />
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/MiaSibuea/MiaSibuea/output/github-contribution-grid-snake.svg" width="100%" />
+</picture>
 
 </div>
 
